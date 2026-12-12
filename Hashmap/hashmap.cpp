@@ -19,7 +19,7 @@ Node* table[ukuran] = {nullptr};
 int hashFunction(string key) {
     int sum = 0;
     //mengambil nilai ASCII tiap karakter, menjumlahkan nilainya, lalu mencari sisa bagi nya (0-4)
-    //nilai hasil bagi akan menjadi index dan menentukan data diletakkan di index mana
+    //nilai sisa bagi akan menjadi index dan menentukan data diletakkan di index mana
     for (char c : key) {
         sum += c;
     }
